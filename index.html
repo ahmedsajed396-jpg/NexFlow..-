@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#081a35">
+  <meta name="description" content="NexFlow — a growing collection of workflow ideas and n8n automation templates by Mesopotamia AI.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="NexFlow">
+  <title>NexFlow — Automate what matters</title>
+  <link rel="icon" href="./icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="NexFlow home"><img src="./assets/logo.png" alt="" width="38" height="38"><span>Nex<span class="brand-flow">Flow</span></span></a>
+      <nav aria-label="Main navigation"><a href="#templates">Templates</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+      <button class="button button-small button-outline" data-install type="button"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Install app</span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> BUILT FOR THE AUTOMATION ERA</div>
+          <h1>Less manual work.<br>More <span class="gradient-text">flow.</span></h1>
+          <p>Discover smarter ways to automate with n8n. NexFlow is building a library of reusable workflow templates for developers, creators and businesses.</p>
+          <div class="actions"><a class="button button-primary" href="#templates">Explore workflows <span aria-hidden="true">↗</span></a><button class="button button-ghost" data-install type="button">Install NexFlow <span aria-hidden="true">↓</span></button></div>
+          <div class="hero-note"><span>JSON-first</span><span>Built for n8n</span><span>Installable PWA</span></div>
+        </div>
+        <div class="visual" aria-label="Illustration of an automated workflow">
+          <div class="visual-top"><span><i></i><i></i><i></i></span><span>WORKFLOW PREVIEW</span><span class="live">● CONCEPT</span></div>
+          <div class="canvas">
+            <div class="canvas-title"><img src="./assets/logo.png" alt="NexFlow" width="46" height="46"><div><strong>Make work flow.</strong><small>Trigger → Process → Deliver</small></div></div>
+            <svg class="connections" viewBox="0 0 440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M115 110 C170 110 160 48 220 48 S275 110 325 110 M115 110 C170 110 160 172 220 172 S275 110 325 110" fill="none" stroke="#3589ee" stroke-width="2" stroke-dasharray="5 6"/><circle cx="220" cy="48" r="4" fill="#2bc5f5"/><circle cx="220" cy="172" r="4" fill="#2bc5f5"/></svg>
+            <div class="node node-start"><span class="node-icon">↯</span><b>Trigger</b><small>Start</small></div>
+            <div class="node node-ai"><span class="node-icon">✧</span><b>AI Agent</b><small>Process</small></div>
+            <div class="node node-data"><span class="node-icon">≡</span><b>Data</b><small>Transform</small></div>
+            <div class="node node-end"><span class="node-icon">✓</span><b>Output</b><small>Deliver</small></div>
+          </div>
+          <div class="visual-bottom"><span><i class="status-dot"></i> Automation architecture</span><code>{ JSON }</code></div>
+        </div>
+      </div>
+    </section>
+    <section class="strip"><div class="wrap strip-inner"><span>DESIGNED AROUND</span><strong>n8n</strong><strong>JSON</strong><strong>AI Agents</strong><strong>APIs</strong></div></section>
+    <section class="section wrap" id="templates">
+      <div class="section-heading"><div><div class="eyebrow blue">THE WORKFLOW LIBRARY</div><h2>Start with a smarter workflow.</h2><p>Explore the categories planned for NexFlow. Downloadable templates are not yet published.</p></div><span class="pill">In development</span></div>
+      <div class="cards">
+        <article class="tile"><span class="tile-icon">✧</span><span class="tag">AI & AGENTS</span><h3>AI-powered workflows</h3><p>Connect AI models to everyday tools and turn incoming requests into useful outputs.</p><div class="mini-flow"><span>Input</span><b>→</b><span>AI</span><b>→</b><span>Result</span></div><span class="tile-footer">Planned collection</span></article>
+        <article class="tile"><span class="tile-icon">↗</span><span class="tag">PRODUCTIVITY</span><h3>Daily automation</h3><p>Reduce repetitive work with event-based workflows, reminders and notifications.</p><div class="mini-flow"><span>Event</span><b>→</b><span>Logic</span><b>→</b><span>Action</span></div><span class="tile-footer">Planned collection</span></article>
+        <article class="tile"><span class="tile-icon">⌘</span><span class="tag">DATA & APIs</span><h3>Connected systems</h3><p>Move, transform and route information between services, databases and APIs.</p><div class="mini-flow"><span>API</span><b>→</b><span>Data</span><b>→</b><span>Sync</span></div><span class="tile-footer">Planned collection</span></article>
+      </div>
+    </section>
+    <section class="how" id="how"><div class="wrap section"><div class="eyebrow blue">FROM IDEA TO AUTOMATION</div><h2>Designed to keep it simple.</h2><p class="section-intro">The intended template workflow, once the library launches.</p><div class="steps"><article><span>01</span><h3>Discover</h3><p>Find a workflow that fits the task you want to automate.</p></article><article><span>02</span><h3>Import</h3><p>Import the workflow JSON into your own n8n instance.</p></article><article><span>03</span><h3>Customize</h3><p>Configure credentials, adapt the logic and test before activation.</p></article></div></div></section>
+    <section class="wrap section" id="about"><div class="install-banner"><img src="./assets/logo.png" alt="" width="82" height="82"><div><div class="eyebrow">YOUR WORKFLOWS, ONE TAP AWAY</div><h2>Take NexFlow with you.</h2><p>Install the web app on your phone or desktop. Reopen the landing page offline after your first visit.</p></div><button class="button button-primary" data-install type="button">Install app <span aria-hidden="true">↓</span></button></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><div><a class="brand" href="#home"><img src="./assets/logo.png" alt="" width="30" height="30"><span>Nex<span class="brand-flow">Flow</span></span></a><p>A product by <strong>Mesopotamia AI.</strong></p></div><div class="footer-right"><a href="#templates">Workflows</a><a href="#home">Back to top ↑</a><small>© <span id="year">2026</span> Mesopotamia AI. NexFlow is an independent project, not affiliated with n8n.</small></div></div></footer>
+  <dialog id="install-dialog" aria-labelledby="install-title"><div class="dialog-top"><img src="./icons/icon-192.png" width="48" height="48" alt=""><button id="close-dialog" class="close" type="button" aria-label="Close">×</button></div><h2 id="install-title">Install NexFlow</h2><p id="install-help">Open your browser menu and choose Install app or Add to Home Screen.</p><button class="button button-primary" id="dismiss-dialog" type="button">Done</button></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
