@@ -1,8 +1,8 @@
 'use strict';
 const PREFIX = 'nexflow-' + self.registration.scope + '-';
-const CACHE = PREFIX + 'v1';
+const CACHE = PREFIX + 'v2';
 const ROOT = self.registration.scope;
-const SHELL = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest', './assets/logo.png', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-192.png', './icons/maskable-512.png'].map(path => new URL(path, ROOT).href);
+const SHELL = ['./', './index.html', './style.css?v=2', './app.js?v=2', './manifest.webmanifest?v=2', './nexflow-logo.png', './nexflow-192.png', './nexflow-512.png', './nexflow-maskable-192.png', './nexflow-maskable-512.png'].map(path => new URL(path, ROOT).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
